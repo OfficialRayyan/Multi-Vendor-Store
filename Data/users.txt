@@ -1,0 +1,3 @@
+admin,admin123,admin@shop.com,ADMIN001,1
+Rayyan,123456,abcd@gmai.com,USER5ZY4HSUI,0
+Saad,123456,abcd@gmai.com,USER5ZY4HSUI,0

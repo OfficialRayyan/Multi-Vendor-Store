@@ -1,0 +1,10 @@
+Order placed at: Sat May 09 21:58:26 2026
+User: Rayyan
+  Laptop x 1 = Rs.50000
+Total: Rs.50000
+----------------
+Order placed at: Sat May 09 21:59:05 2026
+User: Saad
+  Keyboard x 1 = Rs.3000
+Total: Rs.3000
+----------------
